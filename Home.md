@@ -1,11 +1,12 @@
 Welcome to the copycats wiki! :+1: 
 
-Setup main wireframe
+
+
+# About the project
 
 ## Front Page
 
-<strong>(this is a test file for the wiki)</strong>
-
+The background color is #ffffff`
 Created with `get_template_part()` function
 
 
@@ -17,3 +18,8 @@ Sections organized by categories or brands
 ## Pages
 
 - Page green
+
+
+## TODO:
+
+[ ] Paste main idea wireframe
