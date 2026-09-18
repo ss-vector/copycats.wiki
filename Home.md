@@ -6,7 +6,7 @@ Welcome to the copycats wiki! :+1:
 
 ## Front Page
 
-The background color is #ffffff`
+The background color is `#ffffff`  
 Created with `get_template_part()` function
 
 
