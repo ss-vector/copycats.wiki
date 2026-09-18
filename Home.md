@@ -20,8 +20,7 @@ Sections organized by categories or brands
 - Page green
 
 
->[ !NOTE ]
-
-TODO:
+> [ !NOTE ]
+> There are a few things to update
 
 [ ] Paste main idea wireframe
