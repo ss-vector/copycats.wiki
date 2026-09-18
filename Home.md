@@ -20,7 +20,7 @@ Sections organized by categories or brands
 - Page green
 
 
->[! NOTES ]
+>[ !NOTE ]
 
 TODO:
 
