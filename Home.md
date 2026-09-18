@@ -1,11 +1,18 @@
 Welcome to the copycats wiki!
 
+Setup main wireframe
+
 ## Front Page
-(this is a test file for the wiki)
+
+<small>(this is a test file for the wiki)</small>
 Created with `get_template_part()` function
 
 
 ### Template Parts
 
-Organized by categories or brands
+Sections organized by categories or brands
+
+
+## Pages
+
 - Page green
