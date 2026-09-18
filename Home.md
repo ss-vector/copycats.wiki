@@ -1,10 +1,11 @@
-Welcome to the copycats wiki!
+Welcome to the copycats wiki! :+1: 
 
 Setup main wireframe
 
 ## Front Page
 
-<small>(this is a test file for the wiki)</small>
+<strong>(this is a test file for the wiki)</strong>
+
 Created with `get_template_part()` function
 
 
