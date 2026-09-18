@@ -20,6 +20,8 @@ Sections organized by categories or brands
 - Page green
 
 
-## TODO:
+>[! NOTES ]
+
+TODO:
 
 [ ] Paste main idea wireframe
